@@ -1,7 +1,8 @@
-200 domains tested. 57.99999999999999% were behind nothing (84 were behind something). 5 domains could not be tested.<br>
-2 used akamai (1.0%):
+200 domains tested. 57.99999999999999% were behind nothing (84 were behind something). 3 domains could not be tested.<br>
+3 used akamai (1.5%):
 ```
 anandabazar.com
+dnaindia.com
 news.sky.com
 ```
 
@@ -20,9 +21,10 @@ news.sky.com
 
 ```
 
-42 used cloudflare (21.0%):
+43 used cloudflare (21.5%):
 ```
 972mag.com
+alarabiya.net
 ap.org
 apnews.com
 axios.com
