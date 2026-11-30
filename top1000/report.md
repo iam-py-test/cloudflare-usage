@@ -1,5 +1,5 @@
-1000 domains tested. 62.3% were behind nothing (377 were behind something). 60 domains could not be tested.<br>
-31 used akamai (3.1%):
+1000 domains tested. 62.3% were behind nothing (377 were behind something). 57 domains could not be tested.<br>
+28 used akamai (2.8000000000000003%):
 ```
 accuweather.com
 adobe.com
@@ -21,17 +21,14 @@ marriott.com
 mayoclinic.org
 mcafee.com
 meraki.com
-microsoft.com
+mi.com
 mobile.de
 mysql.com
 rakuten.co.jp
 spectrum.com
-telegraph.co.uk
 ups.com
 usda.gov
 webex.com
-xiaomi.com
-xiaomi.net
 ```
 
 3 used bunnycdn (0.3%):
@@ -51,7 +48,7 @@ php.net
 
 ```
 
-166 used cloudflare (16.6%):
+167 used cloudflare (16.7%):
 ```
 33across.com
 academia.edu
@@ -95,7 +92,6 @@ cookiedatabase.org
 cookielaw.org
 cpanel.net
 creativecommons.org
-curseforge.com
 deepl.com
 digitalocean.com
 digitaloceanspaces.com
@@ -165,13 +161,13 @@ people.com
 perplexity.ai
 pexels.com
 pixabay.com
-pixiv.net
 plesk.com
 poki.com
 princeton.edu
 prnewswire.com
 publicnode.com
 quora.com
+r2zb9by05ne1mdf3-a.com
 readthedocs.io
 researchgate.net
 rfc-editor.org
@@ -181,6 +177,7 @@ sagepub.com
 sciencedirect.com
 seedtag.com
 shein.com
+shop.app
 shopify.com
 smartadserver.com
 smilewanted.com
@@ -201,6 +198,7 @@ unisys.com
 unpkg.com
 unruly.co
 vimeo.com
+visa.cn
 vungle.com
 w3.org
 weebly.com
@@ -221,7 +219,7 @@ zoom.com
 zoom.us
 ```
 
-103 used cloudfront (10.299999999999999%):
+106 used cloudfront (10.6%):
 ```
 3lift.com
 a-mo.net
@@ -235,6 +233,8 @@ amazon.com
 amazon.com.au
 amazon.com.br
 amazon.de
+amazon.es
+amazon.fr
 amazon.in
 amazon.it
 amazonalexa.com
@@ -256,6 +256,7 @@ change.org
 charter.net
 checkpoint.com
 company-target.com
+curseforge.com
 dailymotion.com
 datadoghq.com
 deepseek.com
@@ -328,9 +329,11 @@ wsj.com
 zillow.com
 ```
 
-1 used ddosguard (0.1%):
+3 used ddosguard (0.3%):
 ```
+crpt.ru
 netangels.ru
+pikabu.ru
 ```
 
 0 used edgecast (0.0%):
