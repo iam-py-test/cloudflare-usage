@@ -1,11 +1,10 @@
-225 domains tested. 57.333333333333336% were behind nothing (96 were behind something). 7 domains could not be tested.<br>
-6 used akamai (2.666666666666667%):
+225 domains tested. 57.77777777777777% were behind nothing (95 were behind something). 7 domains could not be tested.<br>
+5 used akamai (2.2222222222222223%):
 ```
 cdn.adblockcdn.com
 easylist-downloads.adblockplus.org
 easylist-msie.adblockplus.org
 www.barclaycardrewardsboost.com
-www.microsoft.com
 www.rakuten.ca
 ```
 

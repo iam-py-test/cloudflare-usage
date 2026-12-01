@@ -1,4 +1,4 @@
-361 domains tested. 52.63157894736842% were behind nothing (171 were behind something). 47 domains could not be tested.<br>
+361 domains tested. 52.90858725761773% were behind nothing (170 were behind something). 46 domains could not be tested.<br>
 34 used akamai (9.418282548476455%):
 ```
 amtrak.com

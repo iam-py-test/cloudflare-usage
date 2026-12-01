@@ -1,5 +1,5 @@
-1000 domains tested. 62.3% were behind nothing (377 were behind something). 57 domains could not be tested.<br>
-28 used akamai (2.8000000000000003%):
+1000 domains tested. 62.3% were behind nothing (377 were behind something). 56 domains could not be tested.<br>
+29 used akamai (2.9000000000000004%):
 ```
 accuweather.com
 adobe.com
@@ -8,6 +8,7 @@ arubanetworks.com
 autodesk.com
 cdc.gov
 cisco.com
+cnbc.com
 coupang.com
 fda.gov
 godaddy.com
@@ -48,7 +49,7 @@ php.net
 
 ```
 
-167 used cloudflare (16.7%):
+168 used cloudflare (16.8%):
 ```
 33across.com
 academia.edu
@@ -92,6 +93,7 @@ cookiedatabase.org
 cookielaw.org
 cpanel.net
 creativecommons.org
+curseforge.com
 deepl.com
 digitalocean.com
 digitaloceanspaces.com
@@ -157,6 +159,7 @@ openai.com
 oup.com
 pages.dev
 patreon.com
+paypal.com
 people.com
 perplexity.ai
 pexels.com
@@ -194,7 +197,6 @@ thenai.org
 tinyurl.com
 twitter.com
 uber.com
-unisys.com
 unpkg.com
 unruly.co
 vimeo.com
@@ -219,16 +221,14 @@ zoom.com
 zoom.us
 ```
 
-106 used cloudfront (10.6%):
+105 used cloudfront (10.5%):
 ```
 3lift.com
 a-mo.net
 adsafeprotected.com
 adsrvr.org
 agora.io
-amazon.ca
 amazon.co.jp
-amazon.co.uk
 amazon.com
 amazon.com.au
 amazon.com.br
@@ -256,7 +256,6 @@ change.org
 charter.net
 checkpoint.com
 company-target.com
-curseforge.com
 dailymotion.com
 datadoghq.com
 deepseek.com
@@ -322,10 +321,12 @@ un.org
 unrulymedia.com
 uol.com.br
 verisign.com
+viber.com
 wattpad.com
 wired.com
 wps.com
 wsj.com
+xing.com
 zillow.com
 ```
 
