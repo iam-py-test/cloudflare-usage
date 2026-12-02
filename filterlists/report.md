@@ -1,10 +1,11 @@
-225 domains tested. 57.77777777777777% were behind nothing (95 were behind something). 7 domains could not be tested.<br>
-5 used akamai (2.2222222222222223%):
+225 domains tested. 57.333333333333336% were behind nothing (96 were behind something). 8 domains could not be tested.<br>
+6 used akamai (2.666666666666667%):
 ```
 cdn.adblockcdn.com
 easylist-downloads.adblockplus.org
 easylist-msie.adblockplus.org
 www.barclaycardrewardsboost.com
+www.microsoft.com
 www.rakuten.ca
 ```
 
@@ -24,7 +25,7 @@ www.bentasker.co.uk
 filters.adtidy.org
 ```
 
-61 used cloudflare (27.111111111111114%):
+60 used cloudflare (26.666666666666668%):
 ```
 abp.tt.codes
 abpvn.com
@@ -74,7 +75,6 @@ security.cloudflare-dns.com
 someonewhocares.org
 stanev.org
 tgc.cloud
-theantisocialengineer.com
 threatcluster.io
 threatshare.io
 utilvo.com
