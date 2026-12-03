@@ -1,5 +1,5 @@
-1000 domains tested. 62.6% were behind nothing (374 were behind something). 56 domains could not be tested.<br>
-30 used akamai (3.0%):
+1000 domains tested. 62.1% were behind nothing (379 were behind something). 59 domains could not be tested.<br>
+29 used akamai (2.9000000000000004%):
 ```
 accuweather.com
 adobe.com
@@ -24,13 +24,12 @@ meraki.com
 mi.com
 mobile.de
 mysql.com
+npr.org
 rakuten.co.jp
 spectrum.com
 ups.com
 usda.gov
 webex.com
-xiaomi.com
-xiaomi.net
 ```
 
 3 used bunnycdn (0.3%):
@@ -50,7 +49,7 @@ php.net
 
 ```
 
-166 used cloudflare (16.6%):
+164 used cloudflare (16.400000000000002%):
 ```
 33across.com
 academia.edu
@@ -120,6 +119,7 @@ ft.com
 fwmrm.net
 genius.com
 gitlab.com
+globalsign.com
 hcaptcha.com
 hostgator.com
 hubspot.com
@@ -136,10 +136,8 @@ klaviyo.com
 life360.com
 loc.gov
 maricopa.gov
-markmonitor.com
 media.net
 mediafire.com
-mediatek.com
 medium.com
 merriam-webster.com
 moloco.com
@@ -179,7 +177,6 @@ sagepub.com
 sciencedirect.com
 seedtag.com
 shein.com
-shop.app
 shopify.com
 smartadserver.com
 smilewanted.com
@@ -220,20 +217,24 @@ zoom.com
 zoom.us
 ```
 
-103 used cloudfront (10.299999999999999%):
+108 used cloudfront (10.8%):
 ```
 3lift.com
 a-mo.net
 adsafeprotected.com
 adsrvr.org
 agora.io
+amazon.ca
 amazon.co.jp
 amazon.co.uk
+amazon.co.za
 amazon.com
+amazon.com.au
 amazon.com.br
 amazon.de
 amazon.es
 amazon.fr
+amazon.in
 amazonalexa.com
 amazonaws.com
 amazontrust.com
@@ -285,6 +286,7 @@ latimes.com
 lijit.com
 line.me
 live-video.net
+markmonitor.com
 n-tv.de
 noaa.gov
 note.com
