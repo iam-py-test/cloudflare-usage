@@ -1,4 +1,4 @@
-1000 domains tested. 62.9% were behind nothing (371 were behind something). 57 domains could not be tested.<br>
+1000 domains tested. 62.2% were behind nothing (378 were behind something). 59 domains could not be tested.<br>
 30 used akamai (3.0%):
 ```
 accuweather.com
@@ -21,16 +21,16 @@ marriott.com
 mayoclinic.org
 mcafee.com
 meraki.com
-microsoft.com
 mobile.de
 mysql.com
 npr.org
 rakuten.co.jp
 spectrum.com
-telegraph.co.uk
 ups.com
 usda.gov
 webex.com
+xiaomi.com
+xiaomi.net
 ```
 
 3 used bunnycdn (0.3%):
@@ -50,7 +50,7 @@ php.net
 
 ```
 
-162 used cloudflare (16.2%):
+165 used cloudflare (16.5%):
 ```
 33across.com
 academia.edu
@@ -120,6 +120,7 @@ ft.com
 fwmrm.net
 genius.com
 gitlab.com
+globalsign.com
 hcaptcha.com
 hostgator.com
 hubspot.com
@@ -157,11 +158,11 @@ openai.com
 oup.com
 pages.dev
 patreon.com
+paypal.com
 people.com
 perplexity.ai
 pexels.com
 pixabay.com
-pixiv.net
 plesk.com
 poki.com
 princeton.edu
@@ -178,6 +179,7 @@ sagepub.com
 sciencedirect.com
 seedtag.com
 shein.com
+shop.app
 shopify.com
 smartadserver.com
 smilewanted.com
@@ -186,6 +188,7 @@ sourceforge.net
 spamhaus.org
 stackoverflow.com
 substack.com
+t.co
 tandfonline.com
 teamviewer.com
 techcrunch.com
@@ -216,19 +219,21 @@ zoom.com
 zoom.us
 ```
 
-103 used cloudfront (10.299999999999999%):
+105 used cloudfront (10.5%):
 ```
 3lift.com
 a-mo.net
 adsafeprotected.com
 adsrvr.org
 agora.io
+amazon.ca
 amazon.co.jp
 amazon.co.uk
 amazon.co.za
 amazon.com
-amazon.com.br
-amazon.fr
+amazon.com.au
+amazon.de
+amazon.es
 amazon.in
 amazon.it
 amazonalexa.com

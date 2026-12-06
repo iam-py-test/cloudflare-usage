@@ -1,8 +1,7 @@
-200 domains tested. 56.99999999999999% were behind nothing (86 were behind something). 4 domains could not be tested.<br>
-5 used akamai (2.5%):
+200 domains tested. 57.49999999999999% were behind nothing (85 were behind something). 4 domains could not be tested.<br>
+4 used akamai (2.0%):
 ```
 anandabazar.com
-dnaindia.com
 news.sky.com
 npr.org
 npr.org
