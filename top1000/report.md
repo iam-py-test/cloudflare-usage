@@ -1,5 +1,5 @@
-1000 domains tested. 62.2% were behind nothing (378 were behind something). 59 domains could not be tested.<br>
-30 used akamai (3.0%):
+1000 domains tested. 62.4% were behind nothing (376 were behind something). 60 domains could not be tested.<br>
+28 used akamai (2.8000000000000003%):
 ```
 accuweather.com
 adobe.com
@@ -29,8 +29,6 @@ spectrum.com
 ups.com
 usda.gov
 webex.com
-xiaomi.com
-xiaomi.net
 ```
 
 3 used bunnycdn (0.3%):
@@ -50,7 +48,7 @@ php.net
 
 ```
 
-165 used cloudflare (16.5%):
+164 used cloudflare (16.400000000000002%):
 ```
 33across.com
 academia.edu
@@ -158,7 +156,6 @@ openai.com
 oup.com
 pages.dev
 patreon.com
-paypal.com
 people.com
 perplexity.ai
 pexels.com
@@ -232,8 +229,9 @@ amazon.co.uk
 amazon.co.za
 amazon.com
 amazon.com.au
+amazon.com.br
 amazon.de
-amazon.es
+amazon.fr
 amazon.in
 amazon.it
 amazonalexa.com
@@ -324,7 +322,6 @@ wattpad.com
 wired.com
 wps.com
 wsj.com
-xing.com
 zillow.com
 ```
 

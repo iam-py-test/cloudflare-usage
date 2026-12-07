@@ -1,4 +1,4 @@
-366 domains tested. 78.41530054644808% were behind nothing (79 were behind something). 3 domains could not be tested.<br>
+366 domains tested. 79.78142076502732% were behind nothing (74 were behind something). 3 domains could not be tested.<br>
 0 used akamai (0.0%):
 ```
 
@@ -19,87 +19,81 @@
 
 ```
 
-72 used cloudflare (19.672131147540984%):
+67 used cloudflare (18.30601092896175%):
 ```
-1sta.com
-24ex.com
-2fear.com
 2hell.com
-2no.co
-2savvy.com
-2truth.com
-2tunes.com
 4.fo
-ahscdn.com
-alturl.com
 antiblog.com
-appcurt.com
+appurl.io
+b1.fr
+bc.vc
+bigbig.com
+bitly.cx
 ceesty.com
-chilp.it
 cleanuri.com
-cli.re
 click.discord.com
-clk.sh
-cuty.io
+cutt.ly
 dealtap.com
+destyy.com
 direct-link.net
-echoz.com
-fedishort.com
+dommania.pl
+ebored.com
+exe.io
+ezstat.ru
+fc-lc.com
 filetap.com
-firefone.com
 foot.wiki
-headplug.com
+gamingfun.me
+go.pedido.me
 hereweb.com
-heylink.me
+hitart.com
 hsh.sh
-ibf.tw
-imagehost.pics
-iplogger.com
-iplogger.info
+in.sv
+iplogger.org
 iqr.im
+is.gd
+klclick2.com
 klclick3.com
-knpp.online
+link-center.net
 link-z.net
-link.sv
-linksbr.com.br
-ln.run
+link.sbstck.com
+linkvertise.net
+llili.li
+lyzo.io
 mirrorz.com
 mub.me
 n9.cl
-nxlnk.com
-nyl.as
-photovault.pics
-prediksiyupitoto.xyz
-prettylinks.com
 prolink168.com
-pxl.to
-qrco.de
-rkns.link
-sh.21111993.xyz
+rb.gy
+rebrand.ly
+rebrandly.com
+rekonise.com
+rotf.lol
+s.id
+screenshare.pics
 shortest.link
-shortlink.ad
 shorturl.at
-shre.su
+shorturl.gg
 shrink.pe
 shrinkme.io
-stfly.xyz
-streak-link.com
+sor.bz
+spoo.me
+spqr.to
+stopify.co
 t.co
-tinu.be
+tii.la
 tinyurl.com
-toldyouso.lol
 track.canva.com
-uprot.net
+unim.ma
+url1.io
+usheethe.com
 www.bl.ink
-y0utu.be
-your.ls
 ```
 
-4 used cloudfront (1.092896174863388%):
+3 used cloudfront (0.819672131147541%):
 ```
-a.co
 bstore.smsb.co
-trk.klclick1.com
+trk.klclick3.com
 zpr.io
 ```
 
@@ -118,9 +112,9 @@ zpr.io
 
 ```
 
-0 used sucuri (0.0%):
+1 used sucuri (0.273224043715847%):
 ```
-
+wee.so
 ```
 
 0 used myracloud (0.0%):
