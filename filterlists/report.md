@@ -1,14 +1,18 @@
-227 domains tested. 85.02202643171806% were behind nothing (34 were behind something). 3 domains could not be tested.<br>
-3 used akamai (1.3215859030837005%):
+227 domains tested. 56.38766519823789% were behind nothing (99 were behind something). 9 domains could not be tested.<br>
+6 used akamai (2.643171806167401%):
 ```
 cdn.adblockcdn.com
+easylist-downloads.adblockplus.org
 easylist-msie.adblockplus.org
+www.barclaycardrewardsboost.com
+www.microsoft.com
 www.rakuten.ca
 ```
 
-0 used bunnycdn (0.0%):
+2 used bunnycdn (0.881057268722467%):
 ```
-
+oooo.b-cdn.net
+www.bentasker.co.uk
 ```
 
 0 used cachefly (0.0%):
@@ -21,40 +25,81 @@ www.rakuten.ca
 filters.adtidy.org
 ```
 
-22 used cloudflare (9.691629955947137%):
+62 used cloudflare (27.312775330396477%):
 ```
+abp.tt.codes
 abpvn.com
 adblock.mahakala.is
+adp.magnobiet.com
+ads-for-open-source.readthedocs.io
+anonymousposter.gitlab.io
+anti-ad.net
 api.cat-egory.org
+assets.windscribe.com
 azorult-tracker.net
+blocklist.packettale.com
+blokada.org
 cdn.jsdelivr.net
+cdn.statically.io
 dns-family.adguard.com
-downloads.vivaldi.com
+dns.adgk.net
+dns.adguard.com
+easylist.to
+family.cloudflare-dns.com
+fanboy.co.nz
+feeds.dshield.org
 filter.futa.gg
+filtersheroes.gitlab.io
 gitlab.com
 hblock.molinero.dev
+iplists.firehol.org
 isc.sans.edu
 jansal.net
+lists.blocklist.de
+lpt.lrv.lt
+malsilo.gitlab.io
+malware-filter.gitlab.io
+managedsentinel.com
 mirai.security.gives
+mynext.pro
 netapi.com
+netmountains.de
+nonio.pt
 osint.bambenekconsulting.com
+pastebin.com
+phishing.army
+phishing.mailscanner.info
+raw.githack.com
+rawcdn.githack.com
 repo.andnixsh.com
+secure.fanboy.co.nz
+security.cloudflare-dns.com
 someonewhocares.org
 stanev.org
+tgc.cloud
+threatcluster.io
+threatshare.io
 utilvo.com
 www.accs-net.com
+www.botvrij.eu
+www.dshield.org
+www.fanboy.co.nz
 www.lb.lt
 www.malwaredomainlist.com
+www.stopforumspam.com
+www.team-cymru.org
+www.zoso.ro
 ```
 
-1 used cloudfront (0.4405286343612335%):
+2 used cloudfront (0.881057268722467%):
 ```
 www.i-dont-care-about-cookies.eu
+www.topcashback.com
 ```
 
-0 used ddosguard (0.0%):
+1 used ddosguard (0.4405286343612335%):
 ```
-
+gitflic.ru
 ```
 
 0 used edgecast (0.0%):
@@ -62,12 +107,24 @@ www.i-dont-care-about-cookies.eu
 
 ```
 
-4 used fastly (1.762114537444934%):
+16 used fastly (7.048458149779736%):
 ```
+adaway.org
 adblock-thai.github.io
+badmojr.github.io
+downloads.vivaldi.com
+easydutch-ublockorigin.github.io
+iam-py-test.github.io
+mindveto.app
 mkb2091.github.io
+paulgb.github.io
 rickrolldb.com
+tantalusdrive.github.io
+urlhaus.abuse.ch
+v.firebog.net
+www.eff.org
 www.github.developerdan.com
+www.thedumbterminal.co.uk
 ```
 
 0 used sucuri (0.0%):
