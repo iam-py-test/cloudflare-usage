@@ -1,4 +1,4 @@
-227 domains tested. 56.38766519823789% were behind nothing (99 were behind something). 9 domains could not be tested.<br>
+227 domains tested. 55.50660792951542% were behind nothing (101 were behind something). 11 domains could not be tested.<br>
 6 used akamai (2.643171806167401%):
 ```
 cdn.adblockcdn.com

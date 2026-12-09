@@ -1,5 +1,5 @@
-1000 domains tested. 62.4% were behind nothing (376 were behind something). 60 domains could not be tested.<br>
-30 used akamai (3.0%):
+1000 domains tested. 62.5% were behind nothing (375 were behind something). 62 domains could not be tested.<br>
+28 used akamai (2.8000000000000003%):
 ```
 accuweather.com
 adobe.com
@@ -21,13 +21,11 @@ marriott.com
 mayoclinic.org
 mcafee.com
 meraki.com
-microsoft.com
 mobile.de
 mysql.com
 npr.org
 rakuten.co.jp
 spectrum.com
-telegraph.co.uk
 ups.com
 usda.gov
 webex.com
@@ -105,7 +103,6 @@ discord.media
 discordapp.com
 doubleverify.com
 dreamhost.com
-ecosia.org
 epicgames.com
 eu-1-id5-sync.com
 example.com
@@ -120,9 +117,9 @@ ft.com
 fwmrm.net
 genius.com
 gitlab.com
-globalsign.com
 hcaptcha.com
 hostgator.com
+hostgator.com.br
 hubspot.com
 hugedomains.com
 icanhazip.com
@@ -178,6 +175,7 @@ sagepub.com
 sciencedirect.com
 seedtag.com
 shein.com
+shop.app
 shopify.com
 smartadserver.com
 smilewanted.com
@@ -217,7 +215,7 @@ zoom.com
 zoom.us
 ```
 
-104 used cloudfront (10.4%):
+103 used cloudfront (10.299999999999999%):
 ```
 3lift.com
 a-mo.net
@@ -225,10 +223,10 @@ adsafeprotected.com
 adsrvr.org
 agora.io
 amazon.ca
-amazon.co.jp
 amazon.co.uk
+amazon.co.za
 amazon.com
-amazon.com.au
+amazon.com.br
 amazon.de
 amazon.es
 amazon.fr
@@ -290,7 +288,6 @@ noaa.gov
 note.com
 onet.pl
 pbs.org
-playrix.com
 primevideo.com
 pubmatic.com
 repubblica.it
