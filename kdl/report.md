@@ -1,5 +1,5 @@
-3108 domains tested. 47.71557271557272% were behind nothing (1625 were behind something). 405 domains could not be tested.<br>
-427 used akamai (13.73873873873874%):
+3109 domains tested. 55.8700546799614% were behind nothing (1372 were behind something). 296 domains could not be tested.<br>
+356 used akamai (11.450627211321969%):
 ```
 1.www.s81c.com
 a.jsrdn.com
@@ -78,7 +78,6 @@ assets.alicdn.com
 assets.intuit.com
 assets.intuitcdn.net
 assets.msn.com
-assets.pinterest.com
 assets.staples-static.com
 at.pinterest.com
 att.com
@@ -86,11 +85,13 @@ azure.microsoft.com
 b.alicdn.com
 bo.ebay.com
 br.ebay.com
+br.pinterest.com
 by.ebay.com
 c.go-mpulse.net
 c.s-microsoft.com
 c.salesforce.com
 c1.wfinterface.com
+ca.pinterest.com
 cache.video.iqiyi.com
 cdn-dynmedia-1.microsoft.com
 cdn-production-opera-website.operacdn.com
@@ -109,11 +110,12 @@ consent.cookiebot.com
 cr.ebay.com
 creativecommons.us4.list-manage.com
 css.rbxcdn.com
+cz.pinterest.com
 d.oracleinfinity.io
 dds.dell.com
-de.pinterest.com
 digitalasset.intuit.com
 dimg04.tripcdn.com
+dk.pinterest.com
 do.ebay.com
 dpm.demdex.net
 e100.a.akamaiedge.net
@@ -249,26 +251,23 @@ hp.com
 ht.cdn.turner.com
 hu.pinterest.com
 i.dell.com
+i.ebayimg.com
 i.scdn.co
 i05.appmifile.com
+i1-e.pinimg.com
 i5.ebayimg.com
 ichef.bbc.co.uk
 ichef.bbci.co.uk
-id.pinterest.com
-ie.pinterest.com
 il.ebay.com
 image-us.samsung.com
-images-na.ssl-images-amazon.com
 images.samsung.com
 img-prod-cms-rt-microsoft-com.akamaized.net
 img-s-msn-com.akamaized.net
 img1.wsimg.com
 img6.wsimg.com
-in.pinterest.com
 intuit.com
+ir.ebaystatic.com
 it.pinterest.com
-jp.pinterest.com
-js.rbxcdn.com
 kr.pinterest.com
 kz.ebay.com
 lf16-cdn-tos.tiktokcdn-us.com
@@ -284,9 +283,7 @@ mybbc.files.bbci.co.uk
 mzstatic.com.edgekey.net
 nav.files.bbci.co.uk
 ni.ebay.com
-no.pinterest.com
-nz.pinterest.com
-okra.pinterest.com
+nl.pinterest.com
 p16-sign-sg.tiktokcdn.com
 p16-sign-useast2a.tiktokcdn.com
 p16-sign-va.tiktokcdn.com
@@ -295,26 +292,23 @@ p16-va.tiktokcdn.com
 pa.ebay.com
 pages.ebay.com
 pe.ebay.com
-ph.pinterest.com
-pl.pinterest.com
 pm.pstatic.net
 pmd.cdn.turner.com
 portal-static.imds-cdn.com
 pr.ebay.com
 pt.ebay.com
-pt.pinterest.com
 py.ebay.com
 quickbooks.intuit.com
 r.bing.com
 raka.bing.com
 res-stls-prod.edgesuite.net
 resources.samsung.com
+ro.pinterest.com
 rover.ebay.com
-ru.pinterest.com
 s.go-mpulse.net
+s03.appmifile.com
 s05.appmifile.com
 s20.tiktokcdn.com
-se.pinterest.com
 secure.ally.com
 secure.skypeassets.com
 secureir.ebaystatic.com
@@ -344,93 +338,28 @@ staticview.msn.com
 stc.iqiyipic.com
 sv.ebay.com
 svcb.www.samsung.com.edgekey.net
-t-mobile.scene7.com
 tags-eu.tiqcdn.com
-tesseract.imds-cdn.com
 th.bing.com
 thisis-images.spotifycdn.com
-tr.pinterest.com
-uhf.microsoft.com
-ui.us8.list-manage.com
-uk.pinterest.com
-use.typekit.net
 uy.ebay.com
-v16.tiktokcdn.com
-vam-image.imds-cdn.com
 ve.ebay.com
 webex.com
-widgets.outbrain.com
-wp.sfdcdigital.com
-www.adobe.com
-www.afternic.com
 www.ally.com
-www.apple.com
-www.apple.com.cn
-www.att.com
-www.avast.com
 www.befr.ebay.be
-www.benl.ebay.be
-www.bing.com
 www.cafr.ebay.ca
 www.cisco.com
-www.dell.com
-www.ebay.at
-www.ebay.ca
-www.ebay.ch
-www.ebay.co.uk
-www.ebay.com
-www.ebay.com.au
-www.ebay.com.hk
-www.ebay.com.my
-www.ebay.com.sg
-www.ebay.de
-www.ebay.es
-www.ebay.fr
-www.ebay.ie
-www.ebay.it
-www.ebay.nl
-www.ebay.ph
-www.ebay.pl
-www.hp.com
-www.icloud.com
-www.icloud.com.cn
 www.intuit.com
-www.mcafee.com
-www.mi.co.id
-www.microsoft.com
-www.nortonlifelock.com
 www.oracle.com
 www.pinterest.cl
-www.pinterest.com
-www.pinterest.com.mx
-www.pinterest.de
+www.pinterest.co.kr
+www.pinterest.com.au
 www.pinterest.es
-www.pinterest.fr
-www.pinterest.nz
-www.pinterest.se
-www.salesforce.com
-www.samsung.com
-www.staples.com
-www.t-mobile.com
-www.tiktok.com
-www.triplinkintl.com
-www.webex.com
+www.pinterest.jp
 www.wellsfargo.com
 www.xerox.ca
-www.xerox.co.uk
-www.xerox.com
-www.xerox.de
-www.xerox.es
-www.xerox.fr
-www.xerox.it
-www.xerox.nl
-www.zemanta.com
-www17.wellsfargomedia.com
-www8.hp.com
-za.pinterest.com
 ```
 
-9 used bunnycdn (0.28957528957528955%):
+9 used bunnycdn (0.2894821486008363%):
 ```
 Bunny-Reddit.b-cdn.net
 assets.abovedomains.com
@@ -443,7 +372,7 @@ plausible.io
 trillion-assets.b-cdn.net
 ```
 
-4 used cachefly (0.1287001287001287%):
+4 used cachefly (0.1286587327114828%):
 ```
 roblox-css.cachefly.net
 roblox-images.cachefly.net
@@ -451,7 +380,7 @@ roblox-js.cachefly.net
 roblox-static.cachefly.net
 ```
 
-12 used cdn77 (0.3861003861003861%):
+12 used cdn77 (0.3859761981344484%):
 ```
 1226552209.rsc.cdn77.org
 1450622545.rsc.cdn77.org
@@ -467,7 +396,7 @@ p77-sign-va.tiktokcdn.com
 static-lvlt.xhcdn.com
 ```
 
-282 used cloudflare (9.073359073359073%):
+255 used cloudflare (8.201994210357027%):
 ```
 1y0y7y9io391.wpeproxy.com
 2acdb9b66bb242618283aadb21ede6c1.pacloudflare.com
@@ -477,7 +406,7 @@ static-lvlt.xhcdn.com
 7foxepcf7f.kameleoon.io
 a10681260716.cdn.optimizely.com
 ab.chatgpt.com
-abs-0.twimg.com
+abs.twimg.com
 abs.twimg.com.cdn.cloudflare.net
 ae.linkedin.com
 analytics.twitter.com
@@ -521,6 +450,7 @@ cdn.lr-ingest.io
 cdn.optimizely.com
 cdn.polyfill.io
 cdn.prod.website-files.com
+cdn.shopify.com
 cdn.solvvy.com
 cdn.sstatic.net
 cdn.tinypass.com
@@ -614,7 +544,6 @@ media.zoom.com
 medium.com
 merkle.io
 miro.medium.com
-monorail-edge.shopifysvc.com
 mx.linkedin.com
 my.linkedin.com
 mybluehost.me
@@ -632,6 +561,7 @@ ot.www.cloudflare.com
 pa.linkedin.com
 pages.dev
 paypalobjects.com
+pbs.twimg.com
 pbs.twimg.com.cdn.cloudflare.net
 pe.linkedin.com
 performance.radar.cloudflare.com
@@ -650,7 +580,6 @@ qsc.cf2.quoracdn.net
 quora.com
 rcf.bing.com.cdn.cloudflare.net
 res-8.public.onecdn.static.microsoft.cdn.cloudflare.net
-res.cloudinary.com
 res.public.onecdn.static.microsoft
 resc.cloudinary.com.cdn.cloudflare.net
 researchgate.net
@@ -689,6 +618,7 @@ static.parastorage.com
 static.zdassets.com
 sv.linkedin.com
 t.co
+t.paypal.com
 tb.sb-cd.com
 th.bing.com.cdn.cloudflare.net
 th.linkedin.com
@@ -696,23 +626,14 @@ thenai.org
 time.gov
 tr.linkedin.com
 transcend-cdn.com
-transunion.com
-tt.linkedin.com
 tw.linkedin.com
 twitter.com
 ua.linkedin.com
-uk.linkedin.com
 unpkg.com
 us01ccistatic-c.zoom.us
 us01ccistatic.zoom.us
 use.fontawesome.com
-use.fontawesome.com.cdn.cloudflare.net
-uy.linkedin.com
-ve.linkedin.com
 video.twimg.com
-video.twimg.com.cdn.cloudflare.net
-view.ceros.com
-view.ceros.com.cdn.cloudflare.net
 vimeo.com
 vn.linkedin.com
 vungle.com
@@ -721,39 +642,20 @@ who.int
 workers.cloudflare.com
 workers.dev
 www.appsflyer.com
-www.centinelanalytica.com
 www.cloudflare.com
-www.fandom.com
 www.hcaptcha.com
 www.linkedin.com
-www.linkedin.com.cdn.cloudflare.net
-www.magnite.com
 www.nih.gov
-www.nih.gov.cdn.cloudflare.net
 www.nist.gov
 www.paypal.com.cdn.cloudflare.net
-www.paypalobjects.com.cdn.cloudflare.net
-www.researchgate.net
-www.roku.com
-www.roku.com.cdn.cloudflare.net
-www.shopify.com
-www.thetradedesk.com
-www.thetradedesk.com.cdn.cloudflare.net
-www.w3.org
-www.w3.org.cdn.cloudflare.net
-www.wix.com
-www.zoom.com
 x.com
 xhamster.com
-yuga.com
-za.linkedin.com
 zendesk.com
 zoom.com
 zoom.us
-zw.linkedin.com
 ```
 
-293 used cloudfront (9.427284427284427%):
+275 used cloudfront (8.845287873914442%):
 ```
 a-v2.sndcdn.com
 a.deviantart.net
@@ -766,6 +668,7 @@ account.samsung.com
 adsafeprotected.com
 adsrvr.org
 aem.dropbox.com
+amazon.co.jp
 amazon.co.uk
 amazon.com
 amazon.in
@@ -938,6 +841,7 @@ i4.sndcdn.com
 image.roku.com
 images-eu.ssl-images-amazon.com
 images-fe.ssl-images-amazon.com
+images-na.ssl-images-amazon.com
 images.ctfassets.net
 images.rbxcdn.com
 images.scanalert.com
@@ -953,11 +857,11 @@ js-cdn.dynatrace.com
 js.adsrvr.org
 js.datadome.co
 js.media-lab.ai
+js.rbxcdn.com
 kendo.cdn.telerik.com
 live.staticflickr.com
 loader.us-east-1.prod.mrc-sunrise.marketing.aws.dev
 lp.datadoghq.com
-m.media-amazon.com
 m.soundcloud.com
 media.gnl-live.bbcverticals.com
 mediacache.homeimprovementpages.com.au
@@ -1020,34 +924,14 @@ token.us-west-2.prod.site.p.awsstatic.com
 tree-nation.com
 ui.com
 us01st-cf.zoom.us
-uxfabric.intuitcdn.a.intuit.com
-uxfabric.intuitcdn.net
-va.sndcdn.com
-venmo.com
-videos.ctfassets.net
-vimeo.bynder.com
+use.typekit.net
 w3.siemens.com
 warnerbros.com
-webtools.europa.eu
-widget.external.ignite.marketing.aws.dev
 widget.trustpilot.com
-widgets.engagement-prod.stroeerws.de
 widgets.q4app.com
-widgets.tree-nation.com
-wis.sndcdn.com
 www.amazon.com
-www.datadoghq.com
-www.deviantart.com
-www.dvidshub.net
-www.flickr.com
-www.flickrprints.com
 www.mozorg.moz.works
 www.primevideo.com
-www.samsungcloud.com
-www.t-online.de
-www.telekom.de
-www2.telekom.de
-ychef.files.bbci.co.uk
 ```
 
 0 used ddosguard (0.0%):
@@ -1060,14 +944,14 @@ ychef.files.bbci.co.uk
 
 ```
 
-186 used fastly (5.984555984555985%):
+158 used fastly (5.08201994210357%):
 ```
 a.thumbs.redditmedia.com
 a3.shared.global.fastly.net
-abs.twimg.com
 adobe-aem.map.fastly.net
 api.nextgen.guardianapps.co.uk
 assets.guim.co.uk
+assets.pinterest.com
 atc.spotify.map.fastly.net
 au.pinterest.com
 b.thumbs.redditmedia.com
@@ -1075,9 +959,7 @@ bbc.co.uk
 bbc.com
 bbc.map.fastly.net
 blogs-images.forbes.com
-br.pinterest.com
 browser.sentry-cdn.com
-ca.pinterest.com
 cdn.intellimize.co
 cdn.ketchjs.com
 cdn.speedcurve.com
@@ -1088,15 +970,14 @@ cloudinary.map.fastly.net
 cnn-tls.map.fastly.net
 corporate-media.telekom.com
 ct.pinterest.com
-cz.pinterest.com
 d.sni.global.fastly.net
 daily-mix.scdn.co
 data.api.cnn.io
 data.cnn.com
+de.pinterest.com
 delivery-p167603-e1796511.adobeaemcloud.com
 design-cdn.shipt.com
 devforce.map.fastly.net
-dk.pinterest.com
 dsom-imager-prod.shipt.com
 dualstack.brightcove.map.fastly.net
 dualstack.com.imgix.map.fastly.net
@@ -1131,26 +1012,29 @@ h3.apis.apple.map.fastly.net
 harvesthq.github.io
 hits-secure.theguardian.com
 hw-cdn2.adtng.com
-i.ebayimg.com
 i.etsystatic.com
 i.forbesimg.com
 i.guim.co.uk
 i.pinimg.com
 i.redd.it
 i.vimeocdn.com
-i1-e.pinimg.com
+id.pinterest.com
+ie.pinterest.com
 imageio.forbes.com
 images.forbes.com
 imgix.datadoghq.com
+in.pinterest.com
 int.nyt.com
 interactive.guim.co.uk
 ipv4.ebayweb.map.fastly.net
-ir.ebaystatic.com
+is1-ssl.mzstatic.com
 j.ophan.co.uk
 j.sni.global.fastly.net
+jp.pinterest.com
 jsdelivr.map.fastly.net
 laptop-updates.brave.com
 linkedin.map.fastly.net
+m.media-amazon.com
 m.sni.global.fastly.net
 mbz100.ketch.map.fastly.net
 medallia2.map.fastly.net
@@ -1160,10 +1044,12 @@ media.guim.co.uk
 mosaic.scdn.co
 mx.pinterest.com
 n.sni.global.fastly.net
-nl.pinterest.com
+no.pinterest.com
 nytimes.map.fastly.net
+nz.pinterest.com
 object-storage.shipt.com
 odb.outbrain.com
+okra.pinterest.com
 open.spotify.com
 open.spotifycdn.com
 outbrain.map.fastly.net
@@ -1175,25 +1061,29 @@ paypal-dynamic-cdn.map.fastly.net
 paypal-dynamic.map.fastly.net
 paypal-h3-dynamic-cdn.map.fastly.net
 paypal.map.fastly.net
-pbs.twimg.com
 perimeterx2.map.fastly.net
+ph.pinterest.com
 pickasso.spotifycdn.com
+pl.pinterest.com
 play.vidyard.com
 players.brightcove.net
 preview.redd.it
 prod.pinterest.global.map.fastly.net
 prod.www-fastly-com.map.fastly.net
+pt.pinterest.com
 reddit.map.fastly.net
 registry.api.cnn.io
+res.cloudinary.com
 resources.digital-cloud-west.medallia.com
 resources.digital-cloud.medallia.eu
-ro.pinterest.com
 rss.nytimes.com
+ru.pinterest.com
 rum.hlx.page
 s.imgur.com
 s.pinimg.com
 s.sni.global.fastly.net
 scdnco.spotify.map.fastly.net
+se.pinterest.com
 sourcepoint.theguardian.com
 specials-images.forbesimg.com
 static-cdn.jtvnw.net
@@ -1204,50 +1094,16 @@ static.theguardian.com
 static01.nyt.com
 static01.nytimes.com
 styles.redditmedia.com
-support.theguardian.com
-swissknife.taboola.com
-t.paypal.com
 tls13.spotifycdn.map.fastly.net
 tls13.taboola.map.fastly.net
 tls130rtt.spotifycdn.map.fastly.net
-ton.twimg.com
+tr.pinterest.com
 twimg.twitter.map.fastly.net
-twitch.map.fastly.net
-ui.trailhead.com
-uploads.guim.co.uk
 us.bytedance.map.fastly.net
-v.redd.it
 vimeo-video.map.fastly.net
-vimeo.map.fastly.net
-vp.nyt.com
-www.bbc.co.uk
 www.bbc.com
-www.cnn.com
-www.etsy.com
-www.fastly-insights.com
-www.fastly.com
-www.forbes.com
-www.gandi.net
-www.i.cdn.cnn.com
-www.nytimes.com
-www.paypal.com
-www.paypalobjects.com
-www.pinterest.ca
-www.pinterest.co.kr
-www.pinterest.co.uk
-www.pinterest.com.au
-www.pinterest.dk
-www.pinterest.jp
 www.pinterest.pt
-www.reddit.com
-www.redditstatic.com
-www.shipt.com
-www.taboola.com
-www.telekom.com
-www.theguardian.com
 www.twitch.tv
-x.sni.global.fastly.net
-zilverenkruis.imgix.net
 ```
 
 0 used sucuri (0.0%):
@@ -1285,14 +1141,14 @@ zilverenkruis.imgix.net
 
 ```
 
-3 used netlify (0.09652509652509653%):
+3 used netlify (0.0964940495336121%):
 ```
 amp.dev
 ampproject.org
 lencr.org
 ```
 
-4 used imperva (0.1287001287001287%):
+4 used imperva (0.1286587327114828%):
 ```
 3ivgup7.x.incapdns.net
 digicert.com

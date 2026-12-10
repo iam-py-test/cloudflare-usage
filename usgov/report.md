@@ -1,4 +1,4 @@
-361 domains tested. 52.35457063711911% were behind nothing (172 were behind something). 46 domains could not be tested.<br>
+361 domains tested. 52.07756232686981% were behind nothing (173 were behind something). 48 domains could not be tested.<br>
 34 used akamai (9.418282548476455%):
 ```
 amtrak.com
@@ -106,7 +106,7 @@ usip.org
 usmint.gov
 ```
 
-39 used cloudfront (10.80332409972299%):
+38 used cloudfront (10.526315789473683%):
 ```
 acquisition.gov
 alabama.gov
@@ -130,7 +130,6 @@ nccih.nih.gov
 ncd.gov
 nlm.nih.gov
 noaa.gov
-nsf.gov
 onrr.gov
 osc.gov
 osha.gov

@@ -1,5 +1,5 @@
-1000 domains tested. 62.5% were behind nothing (375 were behind something). 62 domains could not be tested.<br>
-28 used akamai (2.8000000000000003%):
+1000 domains tested. 62.5% were behind nothing (375 were behind something). 59 domains could not be tested.<br>
+29 used akamai (2.9000000000000004%):
 ```
 accuweather.com
 adobe.com
@@ -21,6 +21,7 @@ marriott.com
 mayoclinic.org
 mcafee.com
 meraki.com
+mi.com
 mobile.de
 mysql.com
 npr.org
@@ -48,7 +49,7 @@ php.net
 
 ```
 
-163 used cloudflare (16.3%):
+165 used cloudflare (16.5%):
 ```
 33across.com
 academia.edu
@@ -61,6 +62,7 @@ anydesk.com
 apnews.com
 appsflyer.com
 attn.tv
+auvik.com
 berkeley.edu
 bluehost.com
 box.com
@@ -117,6 +119,7 @@ ft.com
 fwmrm.net
 genius.com
 gitlab.com
+globalsign.com
 hcaptcha.com
 hostgator.com
 hostgator.com.br
@@ -223,6 +226,7 @@ adsafeprotected.com
 adsrvr.org
 agora.io
 amazon.ca
+amazon.co.jp
 amazon.co.uk
 amazon.co.za
 amazon.com
@@ -231,7 +235,6 @@ amazon.de
 amazon.es
 amazon.fr
 amazon.in
-amazon.it
 amazonalexa.com
 amazonaws.com
 amazontrust.com
