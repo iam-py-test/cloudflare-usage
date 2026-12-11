@@ -1,5 +1,5 @@
-1000 domains tested. 62.5% were behind nothing (375 were behind something). 59 domains could not be tested.<br>
-29 used akamai (2.9000000000000004%):
+1000 domains tested. 62.2% were behind nothing (378 were behind something). 59 domains could not be tested.<br>
+33 used akamai (3.3000000000000003%):
 ```
 accuweather.com
 adobe.com
@@ -8,6 +8,7 @@ arubanetworks.com
 autodesk.com
 cdc.gov
 cisco.com
+cnbc.com
 coupang.com
 fda.gov
 godaddy.com
@@ -25,11 +26,14 @@ mi.com
 mobile.de
 mysql.com
 npr.org
+playstation.com
 rakuten.co.jp
 spectrum.com
 ups.com
 usda.gov
 webex.com
+xiaomi.com
+xiaomi.net
 ```
 
 3 used bunnycdn (0.3%):
@@ -49,7 +53,7 @@ php.net
 
 ```
 
-165 used cloudflare (16.5%):
+164 used cloudflare (16.400000000000002%):
 ```
 33across.com
 academia.edu
@@ -119,7 +123,6 @@ ft.com
 fwmrm.net
 genius.com
 gitlab.com
-globalsign.com
 hcaptcha.com
 hostgator.com
 hostgator.com.br
@@ -178,7 +181,6 @@ sagepub.com
 sciencedirect.com
 seedtag.com
 shein.com
-shop.app
 shopify.com
 smartadserver.com
 smilewanted.com
@@ -193,6 +195,7 @@ teamviewer.com
 techcrunch.com
 thenai.org
 tinyurl.com
+trendyol.com
 twitter.com
 uber.com
 unpkg.com
@@ -230,11 +233,11 @@ amazon.co.jp
 amazon.co.uk
 amazon.co.za
 amazon.com
-amazon.com.br
-amazon.de
+amazon.com.au
 amazon.es
 amazon.fr
 amazon.in
+amazon.it
 amazonalexa.com
 amazonaws.com
 amazontrust.com
