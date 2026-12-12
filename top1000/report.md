@@ -1,4 +1,4 @@
-1000 domains tested. 62.2% were behind nothing (378 were behind something). 59 domains could not be tested.<br>
+1000 domains tested. 61.6% were behind nothing (384 were behind something). 62 domains could not be tested.<br>
 33 used akamai (3.3000000000000003%):
 ```
 accuweather.com
@@ -8,7 +8,6 @@ arubanetworks.com
 autodesk.com
 cdc.gov
 cisco.com
-cnbc.com
 coupang.com
 fda.gov
 godaddy.com
@@ -23,12 +22,13 @@ mayoclinic.org
 mcafee.com
 meraki.com
 mi.com
+microsoft.com
 mobile.de
 mysql.com
 npr.org
-playstation.com
 rakuten.co.jp
 spectrum.com
+telegraph.co.uk
 ups.com
 usda.gov
 webex.com
@@ -53,7 +53,7 @@ php.net
 
 ```
 
-164 used cloudflare (16.400000000000002%):
+165 used cloudflare (16.5%):
 ```
 33across.com
 academia.edu
@@ -123,6 +123,7 @@ ft.com
 fwmrm.net
 genius.com
 gitlab.com
+globalsign.com
 hcaptcha.com
 hostgator.com
 hostgator.com.br
@@ -221,7 +222,7 @@ zoom.com
 zoom.us
 ```
 
-103 used cloudfront (10.299999999999999%):
+105 used cloudfront (10.5%):
 ```
 3lift.com
 a-mo.net
@@ -234,7 +235,7 @@ amazon.co.uk
 amazon.co.za
 amazon.com
 amazon.com.au
-amazon.es
+amazon.de
 amazon.fr
 amazon.in
 amazon.it
@@ -269,6 +270,7 @@ dynatrace.com
 eeroup.com
 elasticbeanstalk.com
 espn.com
+europa.eu
 eventbrite.com
 figma.com
 flickr.com
@@ -283,6 +285,7 @@ imdb.com
 intercom.io
 ipify.org
 jetbrains.com
+kahoot.it
 kargo.com
 latimes.com
 lijit.com

@@ -1,8 +1,7 @@
 366 domains tested. 44.53551912568306% were behind nothing (203 were behind something). 20 domains could not be tested.<br>
-2 used akamai (0.546448087431694%):
+1 used akamai (0.273224043715847%):
 ```
 email-sendgrid-deep-linking.chewy.com
-x.co
 ```
 
 0 used bunnycdn (0.0%):
@@ -20,7 +19,7 @@ x.co
 
 ```
 
-168 used cloudflare (45.90163934426229%):
+169 used cloudflare (46.17486338797814%):
 ```
 02ip.ru
 123415.xyz
@@ -114,6 +113,7 @@ link.sbstck.com
 link.sv
 links.e.malwarebytes.com
 linksbr.com.br
+linkswave.net
 linkvertise.com
 linkvertise.net
 llili.li
