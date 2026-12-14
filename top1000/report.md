@@ -1,5 +1,5 @@
-1000 domains tested. 62.1% were behind nothing (379 were behind something). 60 domains could not be tested.<br>
-29 used akamai (2.9000000000000004%):
+1000 domains tested. 62.5% were behind nothing (375 were behind something). 60 domains could not be tested.<br>
+28 used akamai (2.8000000000000003%):
 ```
 accuweather.com
 adobe.com
@@ -8,7 +8,6 @@ arubanetworks.com
 autodesk.com
 cdc.gov
 cisco.com
-cnbc.com
 coupang.com
 fda.gov
 godaddy.com
@@ -49,7 +48,7 @@ php.net
 
 ```
 
-166 used cloudflare (16.6%):
+164 used cloudflare (16.400000000000002%):
 ```
 33across.com
 academia.edu
@@ -122,7 +121,6 @@ gitlab.com
 globalsign.com
 hcaptcha.com
 hostgator.com
-hostgator.com.br
 hubspot.com
 hugedomains.com
 icanhazip.com
@@ -178,7 +176,6 @@ sagepub.com
 sciencedirect.com
 seedtag.com
 shein.com
-shop.app
 shopify.com
 smartadserver.com
 smilewanted.com
@@ -226,11 +223,12 @@ a-mo.net
 adsafeprotected.com
 adsrvr.org
 agora.io
+amazon.ca
 amazon.co.jp
 amazon.co.uk
-amazon.co.za
 amazon.com
 amazon.com.au
+amazon.com.br
 amazon.de
 amazon.es
 amazon.fr
@@ -264,7 +262,6 @@ dotomi.com
 dropcatch.com
 duolingo.com
 dynatrace.com
-eeroup.com
 elasticbeanstalk.com
 espn.com
 europa.eu
@@ -277,11 +274,11 @@ grammarly.com
 gumgum.com
 hbr.org
 huggingface.co
-ieee.org
 imdb.com
 intercom.io
 ipify.org
 jetbrains.com
+kahoot.it
 kargo.com
 latimes.com
 lijit.com
@@ -339,12 +336,11 @@ pikabu.ru
 
 ```
 
-7 used fastly (0.7000000000000001%):
+6 used fastly (0.6%):
 ```
 bbc.co.uk
 bbc.com
 cbsnews.com
-disqus.com
 github.io
 speedtest.net
 www.gov.uk
