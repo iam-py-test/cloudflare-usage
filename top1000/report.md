@@ -1,5 +1,5 @@
-1000 domains tested. 62.5% were behind nothing (375 were behind something). 60 domains could not be tested.<br>
-28 used akamai (2.8000000000000003%):
+1000 domains tested. 61.8% were behind nothing (382 were behind something). 61 domains could not be tested.<br>
+33 used akamai (3.3000000000000003%):
 ```
 accuweather.com
 adobe.com
@@ -21,14 +21,19 @@ marriott.com
 mayoclinic.org
 mcafee.com
 meraki.com
+mi.com
+microsoft.com
 mobile.de
 mysql.com
 npr.org
 rakuten.co.jp
 spectrum.com
+telegraph.co.uk
 ups.com
 usda.gov
 webex.com
+xiaomi.com
+xiaomi.net
 ```
 
 3 used bunnycdn (0.3%):
@@ -48,7 +53,7 @@ php.net
 
 ```
 
-164 used cloudflare (16.400000000000002%):
+166 used cloudflare (16.6%):
 ```
 33across.com
 academia.edu
@@ -127,6 +132,7 @@ icanhazip.com
 ietf.org
 ikea.com
 indeed.com
+intercom.io
 iso.org
 itch.io
 jquery.com
@@ -176,6 +182,7 @@ sagepub.com
 sciencedirect.com
 seedtag.com
 shein.com
+shop.app
 shopify.com
 smartadserver.com
 smilewanted.com
@@ -216,7 +223,7 @@ zoom.com
 zoom.us
 ```
 
-104 used cloudfront (10.4%):
+103 used cloudfront (10.299999999999999%):
 ```
 3lift.com
 a-mo.net
@@ -226,6 +233,7 @@ agora.io
 amazon.ca
 amazon.co.jp
 amazon.co.uk
+amazon.co.za
 amazon.com
 amazon.com.au
 amazon.com.br
@@ -274,8 +282,8 @@ grammarly.com
 gumgum.com
 hbr.org
 huggingface.co
+ieee.org
 imdb.com
-intercom.io
 ipify.org
 jetbrains.com
 kahoot.it
@@ -289,7 +297,6 @@ n-tv.de
 noaa.gov
 note.com
 onet.pl
-pbs.org
 primevideo.com
 pubmatic.com
 repubblica.it
@@ -305,7 +312,6 @@ stripchat.com
 supercell.com
 surveymonkey.com
 t-online.de
-themoviedb.org
 tp-link.com
 tplinkcloud.com
 tradingview.com
