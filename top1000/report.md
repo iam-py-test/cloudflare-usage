@@ -1,5 +1,5 @@
-1000 domains tested. 61.8% were behind nothing (382 were behind something). 61 domains could not be tested.<br>
-33 used akamai (3.3000000000000003%):
+1000 domains tested. 62.3% were behind nothing (377 were behind something). 59 domains could not be tested.<br>
+31 used akamai (3.1%):
 ```
 accuweather.com
 adobe.com
@@ -22,13 +22,11 @@ mayoclinic.org
 mcafee.com
 meraki.com
 mi.com
-microsoft.com
 mobile.de
 mysql.com
 npr.org
 rakuten.co.jp
 spectrum.com
-telegraph.co.uk
 ups.com
 usda.gov
 webex.com
@@ -53,7 +51,7 @@ php.net
 
 ```
 
-166 used cloudflare (16.6%):
+163 used cloudflare (16.3%):
 ```
 33across.com
 academia.edu
@@ -73,7 +71,6 @@ box.com
 branch.io
 braze.com
 britannica.com
-btloader.com
 bugsnag.com
 cambridge.org
 canva.com
@@ -123,7 +120,6 @@ ft.com
 fwmrm.net
 genius.com
 gitlab.com
-globalsign.com
 hcaptcha.com
 hostgator.com
 hubspot.com
@@ -162,6 +158,7 @@ openai.com
 oup.com
 pages.dev
 patreon.com
+paypal.com
 people.com
 perplexity.ai
 pexels.com
@@ -182,7 +179,6 @@ sagepub.com
 sciencedirect.com
 seedtag.com
 shein.com
-shop.app
 shopify.com
 smartadserver.com
 smilewanted.com
@@ -214,7 +210,6 @@ worldbank.org
 wpguardian.com
 wpguardian.io
 wyzecam.com
-x.com
 xhamster.com
 xhamster46.desi
 zendesk.com
@@ -223,7 +218,7 @@ zoom.com
 zoom.us
 ```
 
-103 used cloudfront (10.299999999999999%):
+105 used cloudfront (10.5%):
 ```
 3lift.com
 a-mo.net
@@ -297,6 +292,7 @@ n-tv.de
 noaa.gov
 note.com
 onet.pl
+pbs.org
 primevideo.com
 pubmatic.com
 repubblica.it
@@ -304,6 +300,7 @@ reuters.com
 samsungcloud.com
 scorecardresearch.com
 shalltry.com
+slack.com
 soundcloud.com
 state.gov
 statista.com

@@ -1,4 +1,4 @@
-228 domains tested. 54.824561403508774% were behind nothing (103 were behind something). 12 domains could not be tested.<br>
+228 domains tested. 55.70175438596491% were behind nothing (101 were behind something). 10 domains could not be tested.<br>
 6 used akamai (2.631578947368421%):
 ```
 cdn.adblockcdn.com
@@ -25,7 +25,7 @@ www.bentasker.co.uk
 filters.adtidy.org
 ```
 
-62 used cloudflare (27.192982456140353%):
+61 used cloudflare (26.75438596491228%):
 ```
 abp.tt.codes
 abpvn.com
@@ -39,7 +39,6 @@ assets.windscribe.com
 azorult-tracker.net
 blocklist.packettale.com
 blokada.org
-cdn.jsdelivr.net
 cdn.statically.io
 dns-family.adguard.com
 dns.adgk.net
@@ -107,11 +106,12 @@ gitflic.ru
 
 ```
 
-17 used fastly (7.456140350877193%):
+18 used fastly (7.894736842105263%):
 ```
 adaway.org
 adblock-thai.github.io
 badmojr.github.io
+cdn.jsdelivr.net
 downloads.vivaldi.com
 easydutch-ublockorigin.github.io
 iam-py-test.github.io

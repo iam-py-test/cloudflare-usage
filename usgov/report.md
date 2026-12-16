@@ -1,5 +1,5 @@
-361 domains tested. 52.07756232686981% were behind nothing (173 were behind something). 47 domains could not be tested.<br>
-36 used akamai (9.97229916897507%):
+361 domains tested. 52.35457063711911% were behind nothing (172 were behind something). 45 domains could not be tested.<br>
+34 used akamai (9.418282548476455%):
 ```
 amtrak.com
 atf.gov
@@ -16,14 +16,13 @@ doleta.gov
 fcc.gov
 fda.gov
 fema.gov
-fsa.usda.gov
 ftc.gov
 highways.dot.gov
 jfsc.ndu.edu
-justice.gov
 maritime.dot.gov
 nhtsa.gov
 npin.cdc.gov
+nrc.gov
 nrcs.usda.gov
 nsa.gov
 phmsa.dot.gov
@@ -35,7 +34,6 @@ studentaid.gov
 transit.dot.gov
 transportation.gov
 usda.gov
-usdoj.gov
 usfa.fema.gov
 ```
 
@@ -54,9 +52,11 @@ usfa.fema.gov
 
 ```
 
-48 used cloudflare (13.29639889196676%):
+51 used cloudflare (14.127423822714682%):
 ```
+abmc.gov
 bjs.gov
+census.gov
 cftc.gov
 commerce.gov
 constitutioncenter.org
@@ -85,6 +85,7 @@ loc.gov
 mbda.gov
 nationalparks.org
 ncpc.gov
+nga.gov
 niams.nih.gov
 nij.ojp.gov
 nist.gov
