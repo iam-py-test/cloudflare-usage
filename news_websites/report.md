@@ -1,8 +1,7 @@
 200 domains tested. 56.49999999999999% were behind nothing (87 were behind something). 5 domains could not be tested.<br>
-5 used akamai (2.5%):
+4 used akamai (2.0%):
 ```
 anandabazar.com
-dnaindia.com
 news.sky.com
 npr.org
 npr.org
@@ -115,8 +114,9 @@ wsj.com
 
 ```
 
-3 used fastly (1.5%):
+4 used fastly (2.0%):
 ```
+404media.co
 bbc.com
 bbc.com
 cbsnews.com

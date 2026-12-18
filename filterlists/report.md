@@ -1,4 +1,4 @@
-228 domains tested. 54.385964912280706% were behind nothing (104 were behind something). 13 domains could not be tested.<br>
+228 domains tested. 54.385964912280706% were behind nothing (104 were behind something). 12 domains could not be tested.<br>
 6 used akamai (2.631578947368421%):
 ```
 cdn.adblockcdn.com
@@ -25,13 +25,14 @@ www.bentasker.co.uk
 filters.adtidy.org
 ```
 
-62 used cloudflare (27.192982456140353%):
+63 used cloudflare (27.631578947368425%):
 ```
 abp.tt.codes
 abpvn.com
 adblock.mahakala.is
 adp.magnobiet.com
 ads-for-open-source.readthedocs.io
+alleblock.pl
 anonymousposter.gitlab.io
 anti-ad.net
 api.cat-egory.org

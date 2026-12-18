@@ -1,7 +1,8 @@
-366 domains tested. 44.80874316939891% were behind nothing (202 were behind something). 22 domains could not be tested.<br>
-1 used akamai (0.273224043715847%):
+366 domains tested. 44.53551912568306% were behind nothing (203 were behind something). 20 domains could not be tested.<br>
+2 used akamai (0.546448087431694%):
 ```
 email-sendgrid-deep-linking.chewy.com
+x.co
 ```
 
 0 used bunnycdn (0.0%):
@@ -19,7 +20,7 @@ email-sendgrid-deep-linking.chewy.com
 
 ```
 
-167 used cloudflare (45.62841530054645%):
+168 used cloudflare (45.90163934426229%):
 ```
 02ip.ru
 123415.xyz
@@ -161,6 +162,7 @@ shrinkearn.com
 shrinkme.io
 shrtm.nu
 smarturl.it
+snip.ly
 sor.bz
 spoo.me
 spoturl.com
@@ -190,8 +192,9 @@ y0utu.be
 your.ls
 ```
 
-9 used cloudfront (2.459016393442623%):
+10 used cloudfront (2.73224043715847%):
 ```
+a.co
 bstore.smsb.co
 clicks.eventbrite.com
 qr-codes.io

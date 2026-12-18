@@ -1,5 +1,5 @@
-361 domains tested. 52.63157894736842% were behind nothing (171 were behind something). 47 domains could not be tested.<br>
-33 used akamai (9.141274238227147%):
+361 domains tested. 52.63157894736842% were behind nothing (171 were behind something). 46 domains could not be tested.<br>
+34 used akamai (9.418282548476455%):
 ```
 amtrak.com
 atf.gov
@@ -22,6 +22,7 @@ jfsc.ndu.edu
 maritime.dot.gov
 nhtsa.gov
 npin.cdc.gov
+nrc.gov
 nrcs.usda.gov
 nsa.gov
 phmsa.dot.gov
@@ -83,7 +84,6 @@ loc.gov
 mbda.gov
 nationalparks.org
 ncpc.gov
-nga.gov
 niams.nih.gov
 nij.ojp.gov
 nist.gov
@@ -95,6 +95,7 @@ ornl.gov
 oshrc.gov
 peacecorps.gov
 si.edu
+srbc.net
 travel.state.gov
 tva.com
 usadf.gov
