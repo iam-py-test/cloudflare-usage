@@ -1,5 +1,5 @@
-1000 domains tested. 62.7% were behind nothing (373 were behind something). 61 domains could not be tested.<br>
-28 used akamai (2.8000000000000003%):
+1000 domains tested. 62.2% were behind nothing (378 were behind something). 61 domains could not be tested.<br>
+30 used akamai (3.0%):
 ```
 accuweather.com
 adobe.com
@@ -29,6 +29,8 @@ spectrum.com
 ups.com
 usda.gov
 webex.com
+xiaomi.com
+xiaomi.net
 ```
 
 3 used bunnycdn (0.3%):
@@ -48,7 +50,7 @@ php.net
 
 ```
 
-164 used cloudflare (16.400000000000002%):
+165 used cloudflare (16.5%):
 ```
 33across.com
 academia.edu
@@ -109,6 +111,7 @@ eu-1-id5-sync.com
 example.com
 expireddomains.com
 fandom.com
+faphouse.com
 fiverr.com
 flashtalking.com
 flightradar24.com
@@ -118,7 +121,6 @@ ft.com
 fwmrm.net
 genius.com
 gitlab.com
-globalsign.com
 hcaptcha.com
 hostgator.com
 hubspot.com
@@ -176,6 +178,7 @@ rubiconproject.com
 sagepub.com
 sciencedirect.com
 seedtag.com
+shein.com
 shopify.com
 smartadserver.com
 smilewanted.com
@@ -216,7 +219,7 @@ zoom.com
 zoom.us
 ```
 
-101 used cloudfront (10.100000000000001%):
+104 used cloudfront (10.4%):
 ```
 3lift.com
 a-mo.net
@@ -224,7 +227,8 @@ adsafeprotected.com
 adsrvr.org
 agora.io
 amazon.ca
-amazon.co.jp
+amazon.co.uk
+amazon.co.za
 amazon.com
 amazon.com.au
 amazon.com.br
@@ -288,6 +292,7 @@ n-tv.de
 noaa.gov
 note.com
 onet.pl
+pbs.org
 primevideo.com
 pubmatic.com
 repubblica.it
@@ -312,6 +317,7 @@ trustpilot.com
 ui.com
 un.org
 unrulymedia.com
+uol.com.br
 verisign.com
 viber.com
 wattpad.com
@@ -378,12 +384,11 @@ bund.de
 
 ```
 
-4 used netlify (0.4%):
+3 used netlify (0.3%):
 ```
 launchdarkly.com
 lencr.org
 netlify.app
-stanford.edu
 ```
 
 2 used imperva (0.2%):
