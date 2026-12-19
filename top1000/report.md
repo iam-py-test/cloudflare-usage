@@ -1,4 +1,4 @@
-1000 domains tested. 62.2% were behind nothing (378 were behind something). 61 domains could not be tested.<br>
+1000 domains tested. 61.9% were behind nothing (381 were behind something). 63 domains could not be tested.<br>
 30 used akamai (3.0%):
 ```
 accuweather.com
@@ -21,16 +21,16 @@ marriott.com
 mayoclinic.org
 mcafee.com
 meraki.com
+mi.com
 mobile.de
 mysql.com
 npr.org
 rakuten.co.jp
+rakuten.com
 spectrum.com
 ups.com
 usda.gov
 webex.com
-xiaomi.com
-xiaomi.net
 ```
 
 3 used bunnycdn (0.3%):
@@ -87,7 +87,6 @@ cloudflare-dns.com
 cloudflare.com
 cloudflare.net
 cloudflareinsights.com
-cloudflarestorage.com
 cloudinary.com
 conviva.com
 cookiedatabase.org
@@ -121,6 +120,7 @@ ft.com
 fwmrm.net
 genius.com
 gitlab.com
+globalsign.com
 hcaptcha.com
 hostgator.com
 hubspot.com
@@ -227,7 +227,7 @@ adsafeprotected.com
 adsrvr.org
 agora.io
 amazon.ca
-amazon.co.uk
+amazon.co.jp
 amazon.co.za
 amazon.com
 amazon.com.au
@@ -384,11 +384,12 @@ bund.de
 
 ```
 
-3 used netlify (0.3%):
+4 used netlify (0.4%):
 ```
 launchdarkly.com
 lencr.org
 netlify.app
+stanford.edu
 ```
 
 2 used imperva (0.2%):

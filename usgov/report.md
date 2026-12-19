@@ -1,4 +1,4 @@
-361 domains tested. 52.35457063711911% were behind nothing (172 were behind something). 48 domains could not be tested.<br>
+361 domains tested. 52.35457063711911% were behind nothing (172 were behind something). 46 domains could not be tested.<br>
 34 used akamai (9.418282548476455%):
 ```
 amtrak.com
@@ -52,11 +52,10 @@ usfa.fema.gov
 
 ```
 
-51 used cloudflare (14.127423822714682%):
+50 used cloudflare (13.850415512465375%):
 ```
 abmc.gov
 bjs.gov
-census.gov
 cftc.gov
 commerce.gov
 constitutioncenter.org
@@ -107,7 +106,7 @@ usip.org
 usmint.gov
 ```
 
-36 used cloudfront (9.97229916897507%):
+39 used cloudfront (10.80332409972299%):
 ```
 acquisition.gov
 alabama.gov
@@ -137,6 +136,9 @@ osc.gov
 osha.gov
 sba.gov
 state.gov
+treas.gov
+treasury.gov
+ttb.gov
 usbg.gov
 ushmm.org
 uspto.gov

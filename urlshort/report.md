@@ -1,4 +1,4 @@
-366 domains tested. 47.540983606557376% were behind nothing (192 were behind something). 10 domains could not be tested.<br>
+366 domains tested. 44.53551912568306% were behind nothing (203 were behind something). 21 domains could not be tested.<br>
 2 used akamai (0.546448087431694%):
 ```
 email-sendgrid-deep-linking.chewy.com
