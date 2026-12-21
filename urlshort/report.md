@@ -1,8 +1,7 @@
-366 domains tested. 44.53551912568306% were behind nothing (203 were behind something). 21 domains could not be tested.<br>
-2 used akamai (0.546448087431694%):
+366 domains tested. 45.08196721311475% were behind nothing (201 were behind something). 19 domains could not be tested.<br>
+1 used akamai (0.273224043715847%):
 ```
 email-sendgrid-deep-linking.chewy.com
-x.co
 ```
 
 0 used bunnycdn (0.0%):
@@ -48,6 +47,7 @@ appurl.io
 b1.fr
 bc.vc
 bigbig.com
+bit.do
 bitly.cx
 booplink.com
 buff.ly
@@ -136,7 +136,6 @@ prolink168.com
 promo-visits.site
 pxl.to
 qrco.de
-rb.gy
 rebrand.ly
 rebrandly.com
 rekonise.com
@@ -192,13 +191,14 @@ y0utu.be
 your.ls
 ```
 
-10 used cloudfront (2.73224043715847%):
+11 used cloudfront (3.0054644808743167%):
 ```
 a.co
 bstore.smsb.co
 clicks.eventbrite.com
 qr-codes.io
 qrs.ly
+rb.gy
 trk.klclick.com
 trk.klclick1.com
 trk.klclick2.com

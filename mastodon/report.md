@@ -1,4 +1,4 @@
-186 domains tested. 68.27956989247312% were behind nothing (59 were behind something). 7 domains could not be tested.<br>
+186 domains tested. 68.81720430107528% were behind nothing (58 were behind something). 6 domains could not be tested.<br>
 0 used akamai (0.0%):
 ```
 

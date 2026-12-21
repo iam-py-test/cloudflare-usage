@@ -1,9 +1,10 @@
-1000 domains tested. 61.9% were behind nothing (381 were behind something). 63 domains could not be tested.<br>
-30 used akamai (3.0%):
+1000 domains tested. 62.1% were behind nothing (379 were behind something). 61 domains could not be tested.<br>
+32 used akamai (3.2%):
 ```
 accuweather.com
 adobe.com
 adobe.net
+alibaba.com
 arubanetworks.com
 autodesk.com
 cdc.gov
@@ -21,16 +22,17 @@ marriott.com
 mayoclinic.org
 mcafee.com
 meraki.com
-mi.com
+microsoft.com
 mobile.de
 mysql.com
 npr.org
 rakuten.co.jp
-rakuten.com
 spectrum.com
+telegraph.co.uk
 ups.com
-usda.gov
 webex.com
+xiaomi.com
+xiaomi.net
 ```
 
 3 used bunnycdn (0.3%):
@@ -50,7 +52,7 @@ php.net
 
 ```
 
-165 used cloudflare (16.5%):
+164 used cloudflare (16.400000000000002%):
 ```
 33across.com
 academia.edu
@@ -120,12 +122,10 @@ ft.com
 fwmrm.net
 genius.com
 gitlab.com
-globalsign.com
 hcaptcha.com
 hostgator.com
 hubspot.com
 hugedomains.com
-icanhazip.com
 ietf.org
 ikea.com
 indeed.com
@@ -159,6 +159,7 @@ openai.com
 oup.com
 pages.dev
 patreon.com
+paypal.com
 people.com
 perplexity.ai
 pexels.com
@@ -219,7 +220,7 @@ zoom.com
 zoom.us
 ```
 
-104 used cloudfront (10.4%):
+103 used cloudfront (10.299999999999999%):
 ```
 3lift.com
 a-mo.net
@@ -228,14 +229,12 @@ adsrvr.org
 agora.io
 amazon.ca
 amazon.co.jp
+amazon.co.uk
 amazon.co.za
 amazon.com
 amazon.com.au
 amazon.com.br
 amazon.de
-amazon.es
-amazon.fr
-amazon.in
 amazon.it
 amazonalexa.com
 amazonaws.com
@@ -320,6 +319,7 @@ unrulymedia.com
 uol.com.br
 verisign.com
 viber.com
+warnerbros.com
 wattpad.com
 wired.com
 wps.com
