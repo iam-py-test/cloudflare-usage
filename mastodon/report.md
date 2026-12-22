@@ -1,4 +1,4 @@
-186 domains tested. 68.81720430107528% were behind nothing (58 were behind something). 6 domains could not be tested.<br>
+186 domains tested. 68.27956989247312% were behind nothing (59 were behind something). 6 domains could not be tested.<br>
 0 used akamai (0.0%):
 ```
 
@@ -19,11 +19,12 @@ mastodon.site
 
 ```
 
-50 used cloudflare (26.881720430107524%):
+51 used cloudflare (27.419354838709676%):
 ```
 a.sukazyo.cc
 ac.akirin.xyz
 acat.world
+airwaves.social
 better.boston
 bols.games
 catcore.life

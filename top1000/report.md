@@ -1,10 +1,9 @@
-1000 domains tested. 62.1% were behind nothing (379 were behind something). 61 domains could not be tested.<br>
-32 used akamai (3.2%):
+1000 domains tested. 62.6% were behind nothing (374 were behind something). 60 domains could not be tested.<br>
+31 used akamai (3.1%):
 ```
 accuweather.com
 adobe.com
 adobe.net
-alibaba.com
 arubanetworks.com
 autodesk.com
 cdc.gov
@@ -22,14 +21,14 @@ marriott.com
 mayoclinic.org
 mcafee.com
 meraki.com
-microsoft.com
+mi.com
 mobile.de
 mysql.com
 npr.org
 rakuten.co.jp
 spectrum.com
-telegraph.co.uk
 ups.com
+usda.gov
 webex.com
 xiaomi.com
 xiaomi.net
@@ -52,7 +51,7 @@ php.net
 
 ```
 
-164 used cloudflare (16.400000000000002%):
+162 used cloudflare (16.2%):
 ```
 33across.com
 academia.edu
@@ -159,7 +158,6 @@ openai.com
 oup.com
 pages.dev
 patreon.com
-paypal.com
 people.com
 perplexity.ai
 pexels.com
@@ -192,7 +190,6 @@ t.co
 tandfonline.com
 teamviewer.com
 techcrunch.com
-thenai.org
 tinyurl.com
 trendyol.com
 twitter.com
@@ -220,7 +217,7 @@ zoom.com
 zoom.us
 ```
 
-103 used cloudfront (10.299999999999999%):
+102 used cloudfront (10.2%):
 ```
 3lift.com
 a-mo.net
@@ -233,8 +230,8 @@ amazon.co.uk
 amazon.co.za
 amazon.com
 amazon.com.au
-amazon.com.br
 amazon.de
+amazon.es
 amazon.it
 amazonalexa.com
 amazonaws.com
@@ -276,7 +273,6 @@ grammarly.com
 gumgum.com
 hbr.org
 huggingface.co
-ieee.org
 imdb.com
 ipify.org
 jetbrains.com

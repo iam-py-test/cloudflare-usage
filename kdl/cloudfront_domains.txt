@@ -48,6 +48,7 @@ cf.47cf2c8c9-frontier.amazon.com
 cf.bstatic.com
 cigars.roku.com
 cmp.osano.com
+cn.nytimes.com
 combo.staticflickr.com
 completion.amazon.com
 config.aps.amazon-adsystem.com
@@ -56,7 +57,6 @@ consent.cmp.oath.com
 consent.t-online.de
 consent.trustarc.com
 consent.truste.com
-css.rbxcdn.com
 ct.captcha-delivery.com
 ct.ddc.paypal.com
 ct.ddc.paypal.com.fpc.datadome.co
@@ -180,8 +180,7 @@ i2.sndcdn.com
 i3.sndcdn.com
 i4.sndcdn.com
 image.roku.com
-images-fe.ssl-images-amazon.com
-images-na.ssl-images-amazon.com
+images-eu.ssl-images-amazon.com
 images.ctfassets.net
 images.scanalert.com
 images.secure.ctfassets.net
@@ -201,14 +200,7 @@ live.staticflickr.com
 loader.us-east-1.prod.mrc-sunrise.marketing.aws.dev
 lp.datadoghq.com
 m.soundcloud.com
-media.gnl-live.bbcverticals.com
-mediacache.homeimprovementpages.com.au
-milanuncios.com
 mkt-bitly-media.qrcg.net
-mktg.tags.f5.com
-mybbc-analytics.files.bbci.co.uk
-nexus.ensighten.com
-nih.sites.infr.search.usa.gov
 passport.twitch.tv
 pricegrabber.com
 privacy-cdn.a.intuit.com
@@ -231,7 +223,6 @@ scorecardresearch.com
 sdc-next-statics-prod.dcp.stroeerws.de
 sdk.sharethrough.com
 search.brave.com
-search.nih.gov
 search.usa.gov
 siemens.com
 site-nav.ring.com
@@ -249,7 +240,6 @@ static.adsafeprotected.com
 static.chartbeat.com
 static.claydar.com
 static.cloud.coveo.com
-static.rbxcdn.com
 static.ring.com
 static.snapchat.com
 static.twitchcdn.net
@@ -258,7 +248,6 @@ style.sndcdn.com
 t-online.de
 t0.m.awsstatic.com
 tags.tiqcdn.com
-telekom.de
 thumbnail-cloud.homeimprovementpages.com.au
 tms.oracle.com
 token.us-west-2.prod.site.p.awsstatic.com
@@ -282,15 +271,5 @@ widgets.tree-nation.com
 wis.sndcdn.com
 www.amazon.com
 www.datadoghq.com
-www.deviantart.com
 www.dvidshub.net
-www.flickr.com
-www.flickrprints.com
-www.mozorg.moz.works
-www.nih.gov
 www.primevideo.com
-www.samsungcloud.com
-www.t-online.de
-www.telekom.de
-www2.telekom.de
-ychef.files.bbci.co.uk
