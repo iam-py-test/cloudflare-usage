@@ -1,5 +1,5 @@
-1000 domains tested. 62.6% were behind nothing (374 were behind something). 60 domains could not be tested.<br>
-31 used akamai (3.1%):
+1000 domains tested. 62.6% were behind nothing (374 were behind something). 58 domains could not be tested.<br>
+30 used akamai (3.0%):
 ```
 accuweather.com
 adobe.com
@@ -21,17 +21,16 @@ marriott.com
 mayoclinic.org
 mcafee.com
 meraki.com
-mi.com
+microsoft.com
 mobile.de
 mysql.com
 npr.org
 rakuten.co.jp
 spectrum.com
+telegraph.co.uk
 ups.com
 usda.gov
 webex.com
-xiaomi.com
-xiaomi.net
 ```
 
 3 used bunnycdn (0.3%):
@@ -51,7 +50,7 @@ php.net
 
 ```
 
-162 used cloudflare (16.2%):
+163 used cloudflare (16.3%):
 ```
 33across.com
 academia.edu
@@ -178,6 +177,7 @@ sagepub.com
 sciencedirect.com
 seedtag.com
 shein.com
+shop.app
 shopify.com
 smartadserver.com
 smilewanted.com
@@ -217,21 +217,23 @@ zoom.com
 zoom.us
 ```
 
-102 used cloudfront (10.2%):
+104 used cloudfront (10.4%):
 ```
 3lift.com
 a-mo.net
 adsafeprotected.com
 adsrvr.org
 agora.io
-amazon.ca
 amazon.co.jp
 amazon.co.uk
 amazon.co.za
 amazon.com
 amazon.com.au
+amazon.com.br
 amazon.de
 amazon.es
+amazon.fr
+amazon.in
 amazon.it
 amazonalexa.com
 amazonaws.com
@@ -273,6 +275,7 @@ grammarly.com
 gumgum.com
 hbr.org
 huggingface.co
+ieee.org
 imdb.com
 ipify.org
 jetbrains.com
@@ -312,7 +315,6 @@ trustpilot.com
 ui.com
 un.org
 unrulymedia.com
-uol.com.br
 verisign.com
 viber.com
 warnerbros.com
