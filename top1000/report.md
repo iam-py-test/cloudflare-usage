@@ -1,5 +1,5 @@
-1000 domains tested. 62.6% were behind nothing (374 were behind something). 58 domains could not be tested.<br>
-30 used akamai (3.0%):
+1000 domains tested. 62.8% were behind nothing (372 were behind something). 59 domains could not be tested.<br>
+28 used akamai (2.8000000000000003%):
 ```
 accuweather.com
 adobe.com
@@ -21,13 +21,11 @@ marriott.com
 mayoclinic.org
 mcafee.com
 meraki.com
-microsoft.com
 mobile.de
 mysql.com
 npr.org
 rakuten.co.jp
 spectrum.com
-telegraph.co.uk
 ups.com
 usda.gov
 webex.com
@@ -50,14 +48,13 @@ php.net
 
 ```
 
-163 used cloudflare (16.3%):
+161 used cloudflare (16.1%):
 ```
 33across.com
 academia.edu
 addtoany.com
 allaboutcookies.org
 alphonso.tv
-ancestry.com
 anthropic.com
 anydesk.com
 apnews.com
@@ -177,7 +174,6 @@ sagepub.com
 sciencedirect.com
 seedtag.com
 shein.com
-shop.app
 shopify.com
 smartadserver.com
 smilewanted.com
@@ -217,13 +213,14 @@ zoom.com
 zoom.us
 ```
 
-104 used cloudfront (10.4%):
+105 used cloudfront (10.5%):
 ```
 3lift.com
 a-mo.net
 adsafeprotected.com
 adsrvr.org
 agora.io
+amazon.ca
 amazon.co.jp
 amazon.co.uk
 amazon.co.za
@@ -233,7 +230,6 @@ amazon.com.br
 amazon.de
 amazon.es
 amazon.fr
-amazon.in
 amazon.it
 amazonalexa.com
 amazonaws.com
@@ -315,6 +311,7 @@ trustpilot.com
 ui.com
 un.org
 unrulymedia.com
+uol.com.br
 verisign.com
 viber.com
 warnerbros.com
