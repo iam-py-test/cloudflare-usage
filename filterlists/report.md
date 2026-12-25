@@ -1,5 +1,5 @@
-228 domains tested. 56.14035087719298% were behind nothing (100 were behind something). 8 domains could not be tested.<br>
-6 used akamai (2.631578947368421%):
+229 domains tested. 55.895196506550214% were behind nothing (101 were behind something). 9 domains could not be tested.<br>
+6 used akamai (2.6200873362445414%):
 ```
 cdn.adblockcdn.com
 easylist-downloads.adblockplus.org
@@ -9,7 +9,7 @@ www.microsoft.com
 www.rakuten.ca
 ```
 
-2 used bunnycdn (0.8771929824561403%):
+2 used bunnycdn (0.8733624454148471%):
 ```
 oooo.b-cdn.net
 www.bentasker.co.uk
@@ -20,12 +20,12 @@ www.bentasker.co.uk
 
 ```
 
-1 used cdn77 (0.43859649122807015%):
+1 used cdn77 (0.43668122270742354%):
 ```
 filters.adtidy.org
 ```
 
-63 used cloudflare (27.631578947368425%):
+63 used cloudflare (27.510917030567683%):
 ```
 abp.tt.codes
 abpvn.com
@@ -40,7 +40,6 @@ assets.windscribe.com
 azorult-tracker.net
 blocklist.packettale.com
 blokada.org
-cdn.jsdelivr.net
 cdn.statically.io
 dns-family.adguard.com
 dns.adgk.net
@@ -81,6 +80,7 @@ tgc.cloud
 threatcluster.io
 threatshare.io
 utilvo.com
+vetter.sh
 www.accs-net.com
 www.botvrij.eu
 www.dshield.org
@@ -92,13 +92,13 @@ www.team-cymru.org
 www.zoso.ro
 ```
 
-2 used cloudfront (0.8771929824561403%):
+2 used cloudfront (0.8733624454148471%):
 ```
 www.i-dont-care-about-cookies.eu
 www.topcashback.com
 ```
 
-1 used ddosguard (0.43859649122807015%):
+1 used ddosguard (0.43668122270742354%):
 ```
 gitflic.ru
 ```
@@ -108,11 +108,12 @@ gitflic.ru
 
 ```
 
-17 used fastly (7.456140350877193%):
+17 used fastly (7.423580786026202%):
 ```
 adaway.org
 adblock-thai.github.io
 badmojr.github.io
+cdn.jsdelivr.net
 downloads.vivaldi.com
 easydutch-ublockorigin.github.io
 iam-py-test.github.io
@@ -122,7 +123,6 @@ paulgb.github.io
 rickrolldb.com
 spider-rs.github.io
 tantalusdrive.github.io
-urlhaus.abuse.ch
 v.firebog.net
 www.eff.org
 www.github.developerdan.com

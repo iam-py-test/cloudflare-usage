@@ -1,4 +1,4 @@
-1000 domains tested. 62.8% were behind nothing (372 were behind something). 59 domains could not be tested.<br>
+1000 domains tested. 62.5% were behind nothing (375 were behind something). 62 domains could not be tested.<br>
 28 used akamai (2.8000000000000003%):
 ```
 accuweather.com
@@ -53,7 +53,6 @@ php.net
 33across.com
 academia.edu
 addtoany.com
-allaboutcookies.org
 alphonso.tv
 anthropic.com
 anydesk.com
@@ -186,6 +185,7 @@ t.co
 tandfonline.com
 teamviewer.com
 techcrunch.com
+thenai.org
 tinyurl.com
 trendyol.com
 twitter.com
@@ -220,8 +220,8 @@ a-mo.net
 adsafeprotected.com
 adsrvr.org
 agora.io
+allaboutcookies.org
 amazon.ca
-amazon.co.jp
 amazon.co.uk
 amazon.co.za
 amazon.com
@@ -229,7 +229,6 @@ amazon.com.au
 amazon.com.br
 amazon.de
 amazon.es
-amazon.fr
 amazon.it
 amazonalexa.com
 amazonaws.com
@@ -293,6 +292,7 @@ repubblica.it
 reuters.com
 samsungcloud.com
 scorecardresearch.com
+sensic.net
 shalltry.com
 slack.com
 soundcloud.com
