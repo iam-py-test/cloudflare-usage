@@ -1,4 +1,4 @@
-1000 domains tested. 62.5% were behind nothing (375 were behind something). 62 domains could not be tested.<br>
+1000 domains tested. 62.4% were behind nothing (376 were behind something). 61 domains could not be tested.<br>
 28 used akamai (2.8000000000000003%):
 ```
 accuweather.com
@@ -48,11 +48,12 @@ php.net
 
 ```
 
-161 used cloudflare (16.1%):
+163 used cloudflare (16.3%):
 ```
 33across.com
 academia.edu
 addtoany.com
+allaboutcookies.org
 alphonso.tv
 anthropic.com
 anydesk.com
@@ -173,6 +174,7 @@ sagepub.com
 sciencedirect.com
 seedtag.com
 shein.com
+shop.app
 shopify.com
 smartadserver.com
 smilewanted.com
@@ -220,7 +222,6 @@ a-mo.net
 adsafeprotected.com
 adsrvr.org
 agora.io
-allaboutcookies.org
 amazon.ca
 amazon.co.uk
 amazon.co.za
@@ -229,8 +230,9 @@ amazon.com.au
 amazon.com.br
 amazon.de
 amazon.es
+amazon.fr
+amazon.in
 amazon.it
-amazonalexa.com
 amazonaws.com
 amazontrust.com
 amazonvideo.com
